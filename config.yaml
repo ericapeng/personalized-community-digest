@@ -1,0 +1,14 @@
+ai_backend: codex
+# Optional: set a specific Codex model. Leave blank to use your Codex default.
+codex_model:
+subreddit: youtubers
+fetch_modes:
+  - hot
+  - new
+lookback_hours: 72
+max_posts: 40
+max_comments_per_post: 10
+min_comments: 3
+min_relevance_score: 4
+max_digest_items: 8
+category: Content Creation

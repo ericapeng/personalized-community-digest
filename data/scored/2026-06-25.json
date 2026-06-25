@@ -1,0 +1,51 @@
+{
+  "scored_at": "2026-06-25T19:33:04.784855Z",
+  "threads": [
+    {
+      "post_id": "1uf45yg",
+      "relevance_score": 2,
+      "should_include": false,
+      "noise_reason": "Basic algorithm logistics question with no comments and no reported experiment, outcome, or actionable learning beyond speculation about unlisted-to-public publishing behavior.",
+      "title": "Unlisted > Public: is it good for the algorithm?",
+      "url": "https://www.reddit.com/r/youtubers/comments/1uf45yg/unlisted_public_is_it_good_for_the_algorithm/",
+      "subreddit": "youtubers",
+      "one_sentence_summary": "The poster asks whether uploading videos as unlisted, embedding them elsewhere, then making them public later preserves YouTube's new-video boost.",
+      "why_it_matters": "This touches publishing strategy, but it lacks evidence, analytics, or peer responses, so it is not strong enough for Erica's digest.",
+      "key_takeaways": [
+        "Potentially relevant question for creators who pre-stage videos or embed them before release.",
+        "No data is provided about impressions, CTR, retention, browse traffic, or public-release performance.",
+        "With zero comments, there is no community-tested answer or useful counterexample to extract."
+      ],
+      "best_comment_insight": "No comments were available, so there is no useful peer insight to include.",
+      "how_erica_might_use_this": "If Erica cares about staged releases, she could test unlisted embeds versus scheduled public releases herself, but this thread should not guide strategy on its own.",
+      "tags": [
+        "publishing",
+        "algorithm",
+        "release-strategy"
+      ]
+    },
+    {
+      "post_id": "1ueon78",
+      "relevance_score": 2,
+      "should_include": false,
+      "noise_reason": "Creator finance/admin question with no comments; relevant to YouTube income logistics but not to storytelling, retention, packaging, growth, or content strategy.",
+      "title": "Are there signed versions of the YPP agreements? The bank that I'm doing a home loan with says they would like them",
+      "url": "https://www.reddit.com/r/youtubers/comments/1ueon78/are_there_signed_versions_of_the_ypp_agreements/",
+      "subreddit": "youtubers",
+      "one_sentence_summary": "The poster asks whether YouTube provides signed YPP agreement records for mortgage income verification.",
+      "why_it_matters": "It is tangentially relevant to monetization operations, but it does not offer creative or strategic lessons for Erica's YouTube work.",
+      "key_takeaways": [
+        "Highlights a real creator-business friction point around proving YouTube income to lenders.",
+        "No solution, documentation path, or bank-facing workaround is provided in the post.",
+        "Zero comments means there is no practical peer advice to surface."
+      ],
+      "best_comment_insight": "No comments were available, so there is no useful procedural advice from other creators.",
+      "how_erica_might_use_this": "At most, this is a reminder to keep revenue documentation organized for financial applications; it does not belong in a content strategy digest.",
+      "tags": [
+        "monetization",
+        "creator-finance",
+        "admin"
+      ]
+    }
+  ]
+}
